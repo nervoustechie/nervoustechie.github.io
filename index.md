@@ -6,7 +6,6 @@ Data-trained researcher focused on political economy, institutions, and democrat
 I build analytical tools and write about how data and institutional design shape long-term outcomes.
 
 ## Articles
-
 {% for post in site.posts %}
 - [{{ post.title }}]({{ post.url }})
 {% endfor %}
