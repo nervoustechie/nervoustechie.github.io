@@ -1,8 +1,0 @@
-library(WDI)
-library(ggplot2)
-gini_data <- WDI(country = c("AR", "BR", "BO", ""),
-                 indicator = "SI.POV.GINI",
-                 start = 1950,
-                 end = 2024)
-
-head(gini_data)
