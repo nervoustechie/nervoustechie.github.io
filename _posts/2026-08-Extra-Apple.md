@@ -25,10 +25,6 @@ The choice is just unified memory (RAM) and storage, and color.
 Another point to keep in mind is Support. Apple is often praised for the AppleCare+ program, while other brands do not usually have such a program.
 
 
-
-
-
-
 1) Define what you mean by “... (claim)”.  
 2) Explain the mechanism.  
 3) Give one concrete illustration .
