@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Is Venezuela transitioning to a liberal democracy?"
+date: 2026-04-14
 ---
 
 # Is Venezuela transitioning to a liberal democracy?

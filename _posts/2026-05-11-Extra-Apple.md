@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Apple and ADHD: When Simplicity Becomes Appealing"
+date: 2026-04-14
 ---
 
 # Apple and ADHD: When Simplicity Becomes Appealing
