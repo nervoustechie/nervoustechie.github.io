@@ -1,4 +1,4 @@
-# José Miguel
+
 Data, Politics & Economics
 
 ## About
