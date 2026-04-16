@@ -5,8 +5,6 @@ date: 2026-04-16
 ---
 
 # How is AI contributing to undermine democracy
-
-
 ## Abstract
 Abstract: 
 This essay examines the decline in Western democracies and how AI contributes to it amplifying its vulnerabilities, especially economic stagnation, such as the 2008 financial crisis, and the political polarization most of these countries experience as of today, exploring how deepfakes or bots are used to contribute to the phenomenon called ‘Truth Decay’ by interfering in foreign electoral processes and trying to disrupt public opinion by diverting its course toward certain topics during campaign periods.
