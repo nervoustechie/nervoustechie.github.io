@@ -5,3 +5,4 @@ theme: minima
 header_pages:
   - index.md
   - posts.md
+  - about_me.md
