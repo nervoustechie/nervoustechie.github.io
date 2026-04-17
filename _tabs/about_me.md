@@ -1,4 +1,8 @@
-## Who Am I?
+---
+layout: page
+title: About Me
+order: 4
+---
 I am a data-trained researcher working at the intersection of economics, politics, and history, focused on analyzing how systems shape outcomes and uncovering the mechanisms that drive them through data.
 
 ## Interests
