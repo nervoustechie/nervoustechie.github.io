@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Index
+title: Home
 order: 1
 ---
 Data, Politics & Economics
@@ -14,5 +14,5 @@ This is a selection of some articles I wrote:
 - [How is AI contributing to undermine democracy](/2026/04/16/ai-and-democracy.html)
 
 ## Latest Projects
-You will find here the links to the projects I have worked on:
+Check out my latest projects:
 - [Approximator](https://numandnan-approximator.streamlit.app) 

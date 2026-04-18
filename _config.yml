@@ -3,14 +3,13 @@ lang: en
 
 # https://kevinnovak.github.io/Time-Zone-Picker
 timezone: America/New_York
-title: Jose Miguel
+title: Jose Miguel Santos Roldan
 tagline: Data, Politics & Economics
 description: Data-driven analysis of economic, political, and historical systems.
 
-author:
-  name: Jose Miguel Santos Roldan
-  # sets the `author.url` property. helps Google to disambiguate the correct author of articles
-  url: https://github.com/nervoustechie
+author: Jose Miguel Santos Roldan
+# sets the `author.url` property. helps Google to disambiguate the correct author of articles
+# url: https://github.com/nervoustechie
 
 github:
   username: nervoustechie
