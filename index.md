@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Home
+title: Index
 order: 1
 ---
 Data, Politics & Economics
