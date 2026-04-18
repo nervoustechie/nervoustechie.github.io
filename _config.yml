@@ -33,10 +33,10 @@ theme_mode: light
 toc: false
 
 header_pages:
-  - about_me.md
   - index.md
   - posts.md
   - projects.md
+  - about_me.md
 
 plugins:
   - jekyll-feed

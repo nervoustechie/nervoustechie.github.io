@@ -13,6 +13,6 @@ This is a selection of some articles I wrote:
 - [Brazil Democracy (1985–2025)](/2026/04/14/brazil-democracy.html)
 - [How is AI contributing to undermine democracy](/2026/04/16/ai-and-democracy.html)
 
-## Projects
+## Latest Projects
 You will find here the links to the projects I have worked on:
 - [Approximator](https://numandnan-approximator.streamlit.app) 
