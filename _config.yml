@@ -7,7 +7,10 @@ title: Jose Miguel
 tagline: Data, Politics & Economics
 description: Data-driven analysis of economic, political, and historical systems.
 
-author: Jose Miguel Santos Roldan
+author:
+  name: Jose Miguel Santos Roldan
+  # sets the `author.url` property. helps Google to disambiguate the correct author of articles
+  url: https://github.com/nervoustechie
 
 github:
   username: nervoustechie
@@ -38,4 +41,3 @@ header_pages:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-
