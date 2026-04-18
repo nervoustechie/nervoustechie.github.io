@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Index
-order: 1
+order: 2
 ---
 Data, Politics & Economics
 ## About
